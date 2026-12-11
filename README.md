@@ -1,4 +1,4 @@
-# nodeJS-playground-app
+# Blog App
 
 **Description:**<br>
 Create an application that renders a blog.<br>
