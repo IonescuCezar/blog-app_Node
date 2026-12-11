@@ -1,6 +1,6 @@
 # Blog App
 
-**Description:**<br>
+**Description:** <br>
 Create an application that renders a blog.<br>
 Business logic (controller) coded with Node.js;<br>
 Views coded with ejs (embedded JavaScript);<br>
