@@ -2,11 +2,10 @@
 
 **Description:** <br>
 Create an application that renders a blog.<br>
-Business logic (controller) coded with Node.js;<br>
-Views coded with ejs (embedded JavaScript);<br>
-Posts are stored in a MongoDB instance hosted on a cloud provider;<br>
-Schema (model) designed using mongoose (Object Data Modeling library);<br>
-Routing performed with Express (middleware);<br>
+Organize the code after Model-View-Controller architectural pattern:<br>
+Posts are stored in a MongoDB instance hosted on a cloud provider and have schema (model) designed using mongoose (Object Data Modeling library);<br>
+View(s) were coded with ejs (embedded JavaScript);<br>
+Node.js for business logic (controller) with Express (middleware) for routing;<br>
 
 Tech: Node.js, Express, MongoDB<br>
 
